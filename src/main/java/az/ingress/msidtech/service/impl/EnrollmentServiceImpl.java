@@ -65,8 +65,6 @@ public class EnrollmentServiceImpl implements EnrollmentService {
             throw new RuntimeException("Payment failed");
         }
 
-
-
         Enrollment enrollment = Enrollment.builder()
                 .student(student)
                 .course(course)
